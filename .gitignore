@@ -13,3 +13,4 @@ web/vite.config.ts.timestamp*
 .env
 .env.local
 MangaUpGlobalsecret.txt
+**/screenshots/*.png
